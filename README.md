@@ -64,4 +64,3 @@ Through this application, I practiced managing student records using FIFO operat
 - **Application Type:** Console-Based
 - **Category:** Data Structures & Algorithms
 
-💗 *One project at a time, one concept at a time!* 💻
